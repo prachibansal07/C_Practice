@@ -1,0 +1,53 @@
+/*
+QUESTION 13: Hollow Diamond
+Write a C program to accept N (number of rows in the upper half, including the middle row) and print the following pattern using nested loops.
+Sample Input: 4
+Sample Output:
+   *
+  * *
+ *   *
+*     *
+ *   *
+  * *
+   *
+*/
+#include<stdio.h>
+int main()
+{
+    int i,j,n;
+    scanf("%d",&n);
+    for(i=1;i<=n;i++)
+    {
+        for(j=1;j<=n-i;j++)
+        {
+            printf(" ");
+        }
+        printf("*");
+        if(i>1)
+        {
+            for(j=1;j<=2*i-3;j++)
+            {
+                printf(" ");
+            }
+            printf("*");
+        }
+        printf("\n");
+    }
+    for(i=n-1;i>0;i--)
+    {
+        for(j=1;j<=n-i;j++)
+        {
+            printf(" ");
+        }
+        printf("*");
+        if(i>1)
+        {
+            for(j=1;j<=2*i-3;j++)
+            {
+                printf(" ");
+            }
+            printf("*");
+        }
+        printf("\n");
+    }
+}
